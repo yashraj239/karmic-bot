@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>KARMIC-VASTR Chat</title>
+  <style>
+    html,body { height:100%; margin:0; padding:0; background:#000; }
+    #bot-frame { width:100%; height:100vh; border:0; display:block; }
+  </style>
+</head>
+<body>
+  <iframe
+    id="bot-frame"
+    src="https://cdn.botpress.cloud/webchat/v0/shareable.html?configUrl=https://files.bpcontent.cloud/2025/12/05/08/20251205084135-JJJV1MIH.json"
+    allow="microphone; camera"
+    sandbox="allow-scripts allow-same-origin allow-popups allow-forms">
+  </iframe>
+</body>
+</html>
